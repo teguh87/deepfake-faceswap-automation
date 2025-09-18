@@ -28,7 +28,7 @@ echo "Workspace directories created"
 
 # Clone and setup FaceSwap application
 echo "Cloning FaceSwap repository..."
-APP_DIR="/content/app"
+APP_DIR="./app"
 
 if [ -d "$APP_DIR" ]; then
     echo "Destination $APP_DIR exists, removing it..."
