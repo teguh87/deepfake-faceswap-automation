@@ -61,7 +61,7 @@ add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos
 
 # Install CUDA 11.8
 apt update
-apt -y install cuda-11-8
+apt -y install upgrade cuda-11-8 --allow-change-held-packages
 
 # Update environment variables for current session
 export PATH="/usr/local/cuda-11.8/bin:$PATH"
